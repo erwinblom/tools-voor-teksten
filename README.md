@@ -1,5 +1,7 @@
 # Tools voor Teksten
 
+Begin na uitpakken met [lees-dit-eerst.txt](lees-dit-eerst.txt), naast Start.command.
+
 **Jouw informatie. In bruikbare bestanden. Onder jouw controle.**
 
 Zet documenten om naar Markdown, controleer persoonsgegevens en metadata, voeg documenten samen en vergelijk versies. De documentinhoud wordt op je eigen apparaat verwerkt.

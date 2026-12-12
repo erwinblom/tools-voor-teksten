@@ -21,7 +21,7 @@ const runtimeSha='d38bd5e5a2ddce6bbb5ce45e46e208337da4d51fffe611e567fd32073d6439
 const runtimeUrl=`https://nodejs.org/dist/${runtimeVersion}/${runtimeArchive}`;
 const hash=bytes=>createHash('sha256').update(bytes).digest('hex');
 await stat(join(project,'dist/index.html'));
-for(const required of ['LEESMIJ.md','LICENSE','THIRD_PARTY_NOTICES.md','MERKVOORWAARDEN.md','assets/app-icon.svg','assets/app-icon.png','assets/app-icon.icns','dist/app.webmanifest'])await stat(join(project,required));
+for(const required of ['lees-dit-eerst.txt','LEESMIJ.md','LICENSE','THIRD_PARTY_NOTICES.md','MERKVOORWAARDEN.md','assets/app-icon.svg','assets/app-icon.png','assets/app-icon.icns','dist/app.webmanifest'])await stat(join(project,required));
 await mkdir(output,{recursive:true});
 const cache=join(output,'runtime-cache');await mkdir(cache,{recursive:true});
 const archived=join(cache,runtimeArchive);
@@ -49,12 +49,12 @@ await cp(sourceNode,join(staging,'runtime/node'));await chmod(join(staging,'runt
 await cp(join(extracted,'LICENSE'),join(staging,'runtime/LICENSE-Node.txt'));
 await cp(join(project,'scripts/local-server.mjs'),join(staging,'runtime/local-server.mjs'));
 await cp(join(project,'scripts/start-mac.command'),join(staging,'Start.command'));await chmod(join(staging,'Start.command'),0o755);
-for(const name of ['LEESMIJ.md','LICENSE','THIRD_PARTY_NOTICES.md','MERKVOORWAARDEN.md'])await cp(join(project,name),join(staging,name));
+for(const name of ['lees-dit-eerst.txt','LEESMIJ.md','LICENSE','THIRD_PARTY_NOTICES.md','MERKVOORWAARDEN.md'])await cp(join(project,name),join(staging,name));
 for(const name of ['assets','THIRD_PARTY_LICENSES']){
  try{await cp(join(project,name),join(staging,name),{recursive:true});}catch(error){if(error.code!=='ENOENT')throw error;}
 }
 // Include editable source and AI guidance, without local settings or dependencies.
-for (const name of ['src','tests','examples','assets','public-web','scripts','index.html','AGENTS.md','package.json','package-lock.json','vite.config.js','LICENSE','THIRD_PARTY_NOTICES.md','THIRD_PARTY_LICENSES','MERKVOORWAARDEN.md','README.md']) {
+for (const name of ['src','tests','examples','assets','public-web','scripts','index.html','AGENTS.md','package.json','package-lock.json','vite.config.js','LICENSE','THIRD_PARTY_NOTICES.md','THIRD_PARTY_LICENSES','MERKVOORWAARDEN.md','README.md','lees-dit-eerst.txt']) {
   const target=join(staging,'broncode',name); await mkdir(dirname(target),{recursive:true}); await cp(join(project,name),target,{recursive:true});
 }
 // Dist is a static build only: none of the personal Sites identity  is copied.

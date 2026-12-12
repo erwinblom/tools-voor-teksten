@@ -1,0 +1,42 @@
+TOOLS VOOR TEKSTEN — LEES DIT EERST
+
+Maak van documenten leesbare Markdown, scherm persoonsgegevens af, controleer
+metadata, voeg teksten samen of vergelijk versies. Je originele bestanden worden
+niet overschreven. Je kiest zelf welke resultaten je downloadt.
+
+BEGINNEN OP EEN MAC
+Deze download is voor een Mac met Apple Silicon (M1 of nieuwer), vanaf macOS 13.5.
+Je hoeft Node of Python niet zelf te installeren.
+1. Pak de hele ZIP uit en laat alle onderdelen bij elkaar staan.
+2. Open 'Start.command'. Er opent een Terminal-venster en de tool verschijnt in
+   je browser. Laat het Terminal-venster open zolang je werkt.
+3. Kies 'Probeer een voorbeeld' om rustig te oefenen. Voor eigen werk kies je
+   'Kies map of bestand' en daarna de gewenste bestanden.
+4. Probeer 'Naar Markdown': kies 'Maak Markdown', bekijk de tekst en download het
+   resultaat als .md-bestand of de resultaten samen als ZIP.
+5. Bewaar je downloads vóór je de pagina herlaadt of sluit. De bestandslijst en
+   resultaten worden niet als werkvoorraad bewaard. Stop de lokale server na
+   afloop met Control+C in het Terminal-venster; de browser sluiten stopt hem niet.
+
+WAT KAN ERIN?
+Tekst, HTML, Word (.docx), Markdown en PDF met een tekstlaag. Een ingescande PDF
+heeft eerst OCR nodig; deze tool doet geen OCR en schrijft geen audio uit.
+Controleer altijd de uitvoer, vooral tabellen, opmaak en persoonsgegevens.
+
+GEGEVENS EN AI
+Omzetten, samenvoegen, vergelijken, metadata bekijken en handmatig afschermen
+kunnen lokaal en offline. Voor automatische herkenning met het optionele AI-model
+is de eerste keer internet nodig om modelbestanden te halen en een verplicht
+licentiesignaal te versturen. De documenttekst wordt volgens de werkwijze van de
+tool niet naar een AI-server gestuurd. Lees de bijgevoegde DAL-voorwaarden.
+Een markering als [xxx] is geen garantie dat een tekst volledig anoniem is.
+
+AANPASSEN
+De map 'broncode' bevat de leesbare bron en 'AGENTS.md'. Werk in een kopie met
+onpersoonlijke oefenbestanden. Voor bronwijzigingen heb je Node 22.12 of nieuwer
+nodig: installeer met 'npm ci', bouw met 'npm run build:web' en start met
+'npm run serve'. Laat een AI eerst één kleine wijziging maken en controleer de
+hele route van bestand kiezen tot downloaden. Behoud de licenties en herkomst;
+het AI-model en het merk hebben afzonderlijke voorwaarden.
+
+Meer uitleg: LEESMIJ.md en https://github.com/erwinblom/tools-voor-teksten
